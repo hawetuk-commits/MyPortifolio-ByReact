@@ -33,7 +33,7 @@ function Projects() {
             rel="noopener noreferrer"
             className="role-button-one"
           >
-            View Live Website &nearr;
+            View Live Website ↗
           </a>
         </div>
 
