@@ -647,9 +647,20 @@ h1, h2, h3, h4, .logo-name, .skill-title, .greeting, .preview-title {
     border-bottom: none;
 }
 
+.social-arrow {
+    font-size: 1.1rem;
+    line-height: 1;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
 .social-link:hover {
     background-color: #1a2336;
     color: #eab308;
+}
+
+.social-link:hover .social-arrow {
+    color: #eab308;
+    transform: translate(3px, -3px);
 }
 
 /* Footer */

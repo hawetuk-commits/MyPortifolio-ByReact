@@ -30,7 +30,7 @@ function Contact() {
               <span>
                 <i className="fa-brands fa-github"></i> GitHub
               </span>
-              <span>&nearr;</span>
+              <span className="social-arrow" aria-hidden="true">↗</span>
             </a>
 
             <a
@@ -42,7 +42,7 @@ function Contact() {
               <span>
                 <i className="fa-brands fa-linkedin"></i> LinkedIn
               </span>
-              <span>&nearr;</span>
+              <span className="social-arrow" aria-hidden="true">↗</span>
             </a>
 
             <a
@@ -54,7 +54,7 @@ function Contact() {
               <span>
                 <i className="fa-brands fa-telegram"></i> Telegram
               </span>
-              <span>&nearr;</span>
+              <span className="social-arrow" aria-hidden="true">↗</span>
             </a>
 
             <a
@@ -66,7 +66,7 @@ function Contact() {
               <span>
                 <i className="fa-brands fa-facebook"></i> Facebook
               </span>
-              <span>&nearr;</span>
+              <span className="social-arrow" aria-hidden="true">↗</span>
             </a>
 
             <a
@@ -78,7 +78,7 @@ function Contact() {
               <span>
                 <i className="fa-brands fa-instagram"></i> Instagram
               </span>
-              <span>&nearr;</span>
+              <span className="social-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
