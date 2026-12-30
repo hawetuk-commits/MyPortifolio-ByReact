@@ -1,3 +1,11 @@
+import type { InfoCardItem } from '../types/portfolio';
+
+const infoCards: InfoCardItem[] = [
+  { label: 'INSTITUTION', value: 'Jimma University' },
+  { label: 'ACADEMIC STATUS', value: '3rd Year Engineering' },
+  { label: 'CORE FOCUS', value: 'Full-Stack Development' },
+];
+
 function About() {
   return (
     <section id="about" className="section-about">
@@ -10,20 +18,12 @@ function About() {
       </p>
 
       <div className="information-container">
-        <div className="info-card">
-          <small>INSTITUTION</small>
-          <p>Jimma University</p>
-        </div>
-
-        <div className="info-card">
-          <small>ACADEMIC STATUS</small>
-          <p>3rd Year Engineering</p>
-        </div>
-
-        <div className="info-card">
-          <small>CORE FOCUS</small>
-          <p>Full-Stack Development</p>
-        </div>
+        {infoCards.map((card) => (
+          <div key={card.label} className="info-card">
+            <small>{card.label}</small>
+            <p>{card.value}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
