@@ -1,14 +1,22 @@
 import { useState } from 'react';
 import logoImg from '../assets/images/hawiye.jpg';
+import type { NavLinkItem } from '../types/portfolio';
+
+const navLinks: NavLinkItem[] = [
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
+];
 
 function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
 
-  function handleToggleMenu() {
-    setMenuOpen(!menuOpen);
+  function handleToggleMenu(): void {
+    setMenuOpen((prevOpen) => !prevOpen);
   }
 
-  function closeMenu() {
+  function closeMenu(): void {
     setMenuOpen(false);
   }
 
@@ -39,18 +47,11 @@ function Navbar() {
         </label>
 
         <nav className="nav-menu">
-          <a href="#about" onClick={closeMenu}>
-            About
-          </a>
-          <a href="#skills" onClick={closeMenu}>
-            Skills
-          </a>
-          <a href="#projects" onClick={closeMenu}>
-            Projects
-          </a>
-          <a href="#contact" onClick={closeMenu}>
-            Contact
-          </a>
+          {navLinks.map((link) => (
+            <a key={link.href} href={link.href} onClick={closeMenu}>
+              {link.label}
+            </a>
+          ))}
         </nav>
 
         <a href="#contact" className="talk-button desktop-button">
